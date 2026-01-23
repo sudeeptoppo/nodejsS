@@ -1,0 +1,10 @@
+[
+  {
+    "rollNumber": 1,
+    "name": "John Doe",
+    "course": "Mathematics",
+    "year": 2023
+  },
+  { "rollNumber": 2, "name": "Jane Smith", "course": "Biology", "year": 2023 },
+  { "rollNumber": 1, "name": "brck Johnson", "course": "nodejs", "year": 2023 }
+]
